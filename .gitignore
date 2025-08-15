@@ -1,0 +1,67 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+vm/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+
+# Package distribution/build files
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Output video, audio, and images (customize if you have an output folder)
+output/
+clips/
+*.mp4
+*.mov
+*.avi
+*.wav
+*.jpg
+*.png
+
+# Environment variables and secrets
+.env
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.code-workspace
+*.iml
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints
+
+# Log files and temp files
+logs/
+*.log
+tmp/
+*.tmp
+
+# Test coverage and cache
+.tox/
+.coverage
+.cache
+htmlcov/
+*.cover
+coverage.xml
+nosetests.xml
+
+# Database files
+*.sqlite3
+*.db
+
+# MacOS files
+.DS_Store
+
+# System files
+Thumbs.db
